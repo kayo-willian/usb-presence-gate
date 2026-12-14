@@ -12,7 +12,7 @@ The experimental demonstration was completed and tested on November 22, 2026. Su
 
 > **Not an authentication system or a production security product.** The gate controls only the bundled disposable `presence-demo.service`. USB descriptors can be spoofed. Never use this project to protect SSH, networking, authentication, firewalls, Docker or other essential services.
 
-[Português (Brasil)](pt-BR/README.md) · [Installation](#installation) · [Usage](#usage) · [Recovery](#emergency-recovery-without-python) · [Contributing](#contributing) · [Changelog](CHANGELOG.md)
+[Português (Brasil)](pt-BR/README.md) · [Installation](#installation) · [Usage](#usage) · [Limitations](#limitations-and-extension) · [Recovery](#emergency-recovery-without-python) · [Contributing](#contributing) · [Changelog](CHANGELOG.md)
 
 ## Contents
 
